@@ -15,7 +15,7 @@ Page de présentation (landing page) pour **EduTech**, un logiciel de gestion sc
 - `edutech_logo.png` — logo de la marque
 
 ## Demo
-Ouvrir `index.html` dans un navigateur, ou visiter : `https://khoumariadam-maker.github.io/edutech/`
+Ouvrir `index.html` dans un navigateur.
 
 ## Licence
 © 2025 EduTech — Tous droits réservés.
